@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EBBEFF;
+    background-image: url(./Clip\ path\ group.svg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+}
+
+.box {
+    background-color: white;
+    width: 992px;
+    height: 626px;
+    border-radius: 12px;
+    padding: 55px;
+}
+
+.bom {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    
+
+}
+
+.qa {
+    font-family: 'Work-sans' sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    
+}
+
+.top_stroke {
+    border-top: 3px solid lightgray;
+}
+
+.boom {
+    font-size: 18px;
+    font-family: "Work Sans", sans-serif;
+}
+.bim{
+    font-size: 18px;
+    font-family: "Work Sans", sans-serif;
+    color: #4B0B67;
+    opacity: 0.66;
+}
+.booom{
+    font-size: 42px;
+    font-family:"Work Sans", sans-serif;
+    font-weight: 600px;
+}
+.d{
+    padding-top: 75px;
+}
+.dd{
+    padding-top: 35px;
+}
+.ddd{
+   padding-top: 15px;
+}
+.dddd{
+    padding-top: 15px;
+}
+.ddddd{
+    padding-top: 15px;
+
+}
